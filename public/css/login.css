@@ -1,0 +1,178 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ---------- Page frame ---------- */
+body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    background-color: var(--bg-page);
+    color: var(--ink-color);
+    font-family: var(--font-main);
+}
+
+.app-header, .app-footer {
+    display: flex;
+    align-items: center;
+    background-color: var(--accent-color);
+    color: white;
+}
+
+.app-header {
+    min-height: 64px;
+    padding: 0 24px;
+    border-bottom: 2px solid var(--accent-dark);
+}
+
+
+.app-main {
+    flex: 1;
+    padding: 24px;
+}
+
+.app-footer {
+    min-height: 64px;
+    padding: 0 24px;
+    gap: 14 px;
+    border-top: 2px solid var(--accent-dark);
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.page-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.stack {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* ---------- Header contents ---------- */
+
+.logo {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.header-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.header-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.header-subtitle {
+    font-size: 0.8rem;
+    opacity: 0.85;
+}
+
+/* ---------- Card ---------- */
+
+.card {
+    width: 100%;
+    background-color: var(--form-bg);
+    border: 2px solid var(--line-color);
+}
+
+.card-sm {
+    max-width: 440px;
+}
+
+.card-header {
+    padding: 10px 20px;
+    background-color: var(--accent-light);
+    border-bottom: 2px solid var(--line-color);
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.card-body {
+    padding: 24px;
+}
+
+/* ---------- Forms ---------- */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+label {
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--line-color);
+}
+
+input, select, textarea {
+    width: 100%;
+    min-height: 44px;
+    padding: 8px 10px;
+    font-family: inherit;
+    font-size: 1rem;
+    color: var(--ink-color);
+    background-color: #ffffff;
+    border: 2px solid var(--line-color);
+    border-radius: 2px;
+}
+
+input:focus, select:focus,  textarea:focus {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 1px;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 10px 20px;
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    border: 2px solid var(--line-color);
+    box-shadow: 4px 4px 0 var(--line-color);
+    transition: background-color 0.1s;
+}
+
+.btn:active {
+    transform: translate(4px, 4px);
+    box-shadow: none;
+}
+
+.btn-primary {
+    background-color: var(--accent-color);
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-dark);
+}
+
+.btn-block {
+    width: 100%;
+}

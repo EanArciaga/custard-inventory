@@ -1,0 +1,12 @@
+:root {
+    --font-main:    'Courier New', Courier, monospace;
+    
+    --bg-page:      #f3ede2;
+    --form-bg:      #faf7f2;
+    --ink-color:    #2b2826;
+    --line-color:   #564e43;
+    --ink-color-15: rgba(43, 40, 38, 0.15);
+    --accent-color: #4a6fa5;
+    --accent-dark:  #3b5a86;
+    --accent-light: rgba(74, 111, 165, 0.08);
+}
